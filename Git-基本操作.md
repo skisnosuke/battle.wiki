@@ -10,6 +10,7 @@
 ``git add .``  
 ``git commit -m "message"``  
 ``git push``  
+(初回は)``git push -u origin ブランチ名``
 
 ## 現在のブランチを確認
 ``git branch -a``  
