@@ -15,7 +15,8 @@
 ``git branch -a``  
 
 ## プルリクエスト
-レビューしてもらったら マージ
+``gh pr create``
+- レビューしてもらったら マージ
 
 
 # github アプリ
@@ -29,4 +30,4 @@
 - Push(右上のボタン Push origin)
 - プルリク(画面上 branch → Create pull request)
 - コメントを待つ
- mainブランチにマージ (Merge pull request → Confirm merge)
+- mainブランチにマージ (Merge pull request → Confirm merge)
