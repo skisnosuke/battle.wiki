@@ -16,9 +16,9 @@
 
 ## プルリクエスト
 - プルリクの立ち上げ
-  ``gh pr create``  
+  - ``gh pr create``  
 - プルリクのマージ(レビューしてもらった後)
-  ``gh pr merge``
+  - ``gh pr merge``
 
 
 # github アプリ
