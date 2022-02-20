@@ -15,8 +15,10 @@
 ``git branch -a``  
 
 ## プルリクエスト
-``gh pr create``
-- レビューしてもらったら マージ
+- プルリクの立ち上げ
+  ``gh pr create``  
+- プルリクのマージ(レビューしてもらった後)
+  ``gh pr merge``
 
 
 # github アプリ
